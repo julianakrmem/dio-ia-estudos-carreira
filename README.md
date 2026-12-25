@@ -25,3 +25,7 @@ Ver `cronograma.md`.
 
 ## Nível 3 — Agente: workspace
 Esta pasta, com README, cronograma, anotações e recursos.
+
+## Autora
+Juliana Carmem Costa — estudante de Medicina (FAG) e Terapia Ocupacional (UniFatecie), ex-programadora.
+GitHub: https://github.com/julianakrmem
